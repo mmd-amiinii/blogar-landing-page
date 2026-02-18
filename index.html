@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="./src/output.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+  <title>Blogr</title>
+</head>
+<body class="min-w-[375px] min-h-screen bg-white">
+  <div class="main-container size-full overflow-hidden">
+    <header class="bg-[linear-gradient(to_bottom,rgba(255,143,112,0.95),rgba(255,61,84,0.95)),url('/images/bg-pattern-intro-mobile.svg')] lg:bg-[linear-gradient(to_bottom,rgba(255,143,112,0.95),rgba(255,61,84,0.95)),url('/images/bg-pattern-intro-desktop.svg')] bg-no-repeat bg-center px-[18px] sm:px-[30px] md:px-[40px] lg:px-[100px] py-[40px] h-[530px] rounded-bl-[100px] relative">
+      <div class="logo-&-menu flex justify-between md:justify-start md:gap-[60px] lg:gap-[100px] items-center relative">
+        <div class="logo-container">
+          <img class="w-[70px] md:w-[80px] lg:w-auto" src="images/logo.svg" alt="">
+        </div>
+        <div class="mobile-menu-icon-container md:hidden">
+          <div class="mobile-menu-icon">
+            <img class="open-mobile-menu w-[28px] cursor-pointer" src="images/icon-hamburger.svg" alt="">
+            <img class="close-mobile-menu hidden cursor-pointer" src="images/icon-close.svg" alt="">
+          </div>
+          <menu class="mobile-menu-container hidden md:hidden absolute w-full left-0 top-[70px] rounded-lg bg-white p-6 divide-y">
+            <ul class="mobile flex flex-col size-full gap-[20px]">
+              <li class="product relative flex flex-col items-center">
+                <div class="item-label flex items-center gap-2">
+                  <a class="text-lg font-medium text-[#4b5862]"href="#">Product</a>
+                  <img src="images/icon-arrow-dark.svg" alt="">
+                </div>
+                <div class="item-content mb-5 relative top-4 size-full bg-[rgba(75,88,98,0.1)] rounded-lg py-4 hidden">
+                  <ul class="item-inner-menu flex flex-col items-center gap-3 text-[#4b5862] text-lg">
+                    <li><a class="hover:underline underline-offset-4" href="#">OverView</a></li>
+                    <li><a class="hover:underline underline-offset-4" href="#">Pricing</a></li>
+                    <li><a class="hover:underline underline-offset-4" href="#">Marketplace</a></li>
+                    <li><a class="hover:underline underline-offset-4" href="#">Features</a></li>
+                    <li><a class="hover:underline underline-offset-4" href="#">Integrations</a></li>
+                  </ul>
+                </div>
+              </li>
+              <li class="Company flex flex-col items-center">
+                <div class="item-label flex items-center gap-2">
+                  <a class="text-lg font-medium text-[#4b5862]" href="#">Company</a>
+                  <img src="images/icon-arrow-dark.svg" alt="">
+                </div>
+                <div class="item-content mb-5 relative top-4 size-full bg-[rgba(75,88,98,0.1)] rounded-lg py-4 hidden">
+                  <ul class="item-inner-menu flex flex-col items-center gap-3 text-[#4b5862] text-lg">
+                    <li><a class="hover:underline underline-offset-4" href="#">About</a></li>
+                    <li><a class="hover:underline underline-offset-4" href="#">Team</a></li>
+                    <li><a class="hover:underline underline-offset-4" href="#">Blog</a></li>
+                    <li><a class="hover:underline underline-offset-4" href="#">Careers</a></li>
+                  </ul>
+                </div>
+              </li>
+              <li class="connect flex flex-col items-center">
+                <div class="item-label flex items-center gap-2">
+                  <a  class="text-lg font-medium text-[#4b5862]"href="#">Connect</a>
+                  <img class="rotate-180" src="images/icon-arrow-dark.svg" alt="">
+                </div>
+                <div class="item-content relative top-4 size-full bg-[rgba(75,88,98,0.1)] rounded-lg py-4">
+                  <ul class="item-inner-menu flex flex-col items-center gap-3 text-[#4b5862] text-lg">
+                    <li><a class="hover:underline underline-offset-4" href="#">contact</a></li>
+                    <li><a class="hover:underline underline-offset-4" href="#">Newsletter</a></li>
+                    <li><a class="hover:underline underline-offset-4" href="#">Linkedln</a></li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+            <div class="registration-container flex flex-col gap-2 items-center pt-7 mt-7">
+              <div class="login px-8 py-3 rounded-3xl text-[#25252d] cursor-pointer">
+                <span class="login-text text-lg font-medium  rounded-3xl">Login</span>
+              </div>
+              <div class="signup px-8 py-3 rounded-3xl cursor-pointer active-registration-btn-mobile">
+                <span class="signup-text text-lg font-medium ">Sing Up</span>
+              </div>
+            </div>
+          </menu>
+        </div>
+        <div class="desktop-menu-container hidden md:flex justify-between items-center w-full">
+          <menu class="desktop-menu ">
+            <ul class="desktop flex items-center gap-[30px] lg:gap-[50px]">
+              <li class="product relative">
+                <div class="item-label text-white/80 hover:text-white hover:underline underline-offset-4 flex gap-2 items-center">
+                  <a class="font-medium text-[15px] lg:text-lg" href="#">Product</a>
+                  <img class="" src="images/icon-arrow-light.svg" alt="">
+                </div>
+                <div class="item-content absolute w-[150px] px-4 py-6 rounded-lg bg-white top-10 left-[-20px] hidden">
+                  <ul class="item-inner-menu flex flex-col gap-4">
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Overview</a></li>
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Pricing</a></li>
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Marketplace</a></li>
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Features</a></li>
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Integrations</a></li>
+                  </ul>
+                </div>
+              </li>
+              <li class="company relative">
+                <div class="item-label text-white/80 hover:text-white hover:underline underline-offset-4 flex gap-2 items-center">
+                  <a class="font-medium text-[15px] lg:text-lg" href="#">Company</a>
+                  <img class="" src="images/icon-arrow-light.svg" alt="">
+                </div> 
+                <div class="item-content absolute w-[150px] px-4 py-6 rounded-lg bg-white top-10 left-[-20px] hidden">
+                  <ul class="item-inner-menu flex flex-col gap-4">
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">About</a></li>
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Team</a></li>
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Blog</a></li>
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Careers</a></li>
+                  </ul>
+                </div>
+              </li>
+              <li class="connect relative">
+                <div class="item-label text-white/80 hover:text-white hover:underline underline-offset-4 flex gap-2 items-center">
+                  <a class="font-medium text-[15px] lg:text-lg" href="#">Connect</a>
+                  <img class="" src="images/icon-arrow-light.svg" alt="">
+                </div>
+                <div class="item-content absolute w-[150px] px-4 py-6 rounded-lg bg-white top-10 left-[-20px] hidden">
+                  <ul class="item-inner-menu flex flex-col gap-4">
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Contact</a></li>
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Newsletter</a></li>
+                    <li><a class="text-sm text-[#4b5862] hover:text-[#25252d] font-medium hover:font-semibold" href="#">Linkedln</a></li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </menu>
+          <div class="registration-container flex items-center">
+            <div class="login px-5 py-3 text-white/80 rounded-3xl flex justify-center items-center cursor-pointer">
+              <span class="login-text text-lg font-medium md:text-[15px] lg:text-lg">Login</span>
+            </div>
+            <div class="signup px-5 lg:px-8 py-3 text-white/80 rounded-3xl flex justify-center items-center cursor-pointer active-registration-btn active-registration-btn-desktop">
+              <span class="singup-text text-lg font-medium md:text-[15px] lg:text-lg">Sign Up</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header-texts flex flex-col items-center mt-[110px] font-ove px-[35px]">
+        <div class="title text-center">
+          <p class="tilte-text text-[28px]  text-white leading-snug md:text-[38px] lg:text-[52px] xl:text-[64px]">A modern publishinbg platform</p>
+        </div>
+        <div class="motto">
+          <p class="motto-text text-center text-white/60 font-light mt-[10px] md:text-lg lg:text-[20px]">Grow your audience and build your online brand</p>
+        </div>
+      </div>
+      <div class="action-btn-container flex flex-shrink-0 justify-center text-sm font-bold font-ubu gap-5 text-white mt-[40px]">
+        <div class="start-btn w-[120px] md:w-[160px] py-[10px] text-[#ff525d] active-action-btn rounded-3xl flex justify-center items-center cursor-pointer">
+          <button class="start-free-btn md:text-lg">Start for Free</button>
+        </div>
+        <div class="learn-btn w-[120px] md:w-[160px] py-[10px] border border-[rgba(255,122,133)] rounded-3xl flex justify-center items-center not-active-action-btn transition-colors cursor-pointer">
+          <button class="learn-more-btn md:text-lg">Learn More</button>
+        </div>
+      </div>
+    </header>
+    <main class="pt-[100px] flex flex-col items-center">
+      <div class="main-title w-full flex justify-center">
+        <span class="main-title text-[24px] font-semibold text-[#3d3f61]">Designed for the future</span>
+      </div>
+      <div class="main-content">
+        <div class="first mt-[50px] lg:mt-[100px] flex flex-col lg:flex-row-reverse items-center gap-[50px] lg:gap-0 relative">
+          <div class="first-img relative lg:w-[50%]">
+            <img class="hidden lg:block absolute lg:right-[-100px] xl:right-[-150px]  top-[50%] translate-y-[-50%]" src="images/illustration-editor-desktop.svg" alt="">
+            <img class="lg:hidden" src="images/illustration-editor-mobile.svg" alt="">
+          </div>
+          <div class="first-text lg:w-[50%] flex lg:col-start-1 lg:row-start-1 lg:text-left flex-col gap-[40px] text-center px-10 lg:pl-[100px] xl:pl-[200px] lg:pr-0">
+            <div class="introducing-container space-y-3">
+              <p class="introducing-title text-[24px] font-semibold text-[#3d3f61] px-[50px] lg:px-0">
+                Introducing an extensible editor
+              </p>
+              <p class="introducing-description text-[15px] lg:text-sm text-[#4b5862]">
+                Bloor teatures an exceedingly intuitive interrace waich lets you tocus on one thing: creating content. The editor supports management of multiple blogs and allows easy manipulation of embeds such as images.
+                videos, and markdown. Extensibility with plugins and themes provide easy ways to add functionality or change the looks of a blog.
+              </p>
+            </div>
+            <div class="robust-container space-y-3">
+              <p class="robust-title text-[24px] font-semibold text-[#3d3f61] px-[50px] lg:px-0">
+                Robust content management
+              </p>
+              <p class="robust-description text-[15px] lg:text-sm text-[#4b5862]">
+                Flexible content management enables users to easily move through posts. Increase the usability of your blog by adding customized categories, sections, format, or flow. With this functionality, you're in full control.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="second w-full h-[500px] lg:h-[300px] mt-[280px] rounded-tr-[100px] rounded-bl-[100px] bg-[#1a354c] relative bg-[url('/images/bg-pattern-circles.svg')] bg-cover bg-[position:center_-250px] bg-no-repeat lg:bg-[position:-145px_-350px] lg:bg-[length:700px_auto] xl:bg-[length:800px_auto] flex flex-col lg:flex-row items-center lg:px-[50px] xl:px-[250px]">
+          <div class="second-img relative top-[-30%] lg:top-0 lg:w-1/2">
+            <img class="max-w-[400px] md:max-w-[450px]" src="images/illustration-phones.svg" alt="">
+          </div>
+          <div class="second-text lg:w-1/2 lg:top-[50%] lg:translate-y-[-50%] lg:relative flex flex-col gap-[25px] text-center lg:text-left px-10 lg:px-0 mt-[-180px]">
+            <p class="second-title text-[33px] text-white px-[40px] lg:px-0"> State of the Art Infrastructure</p>
+            <p class="second-description text-[15px] lg:text-sm text-white/60 lg:pr-[50px]"> 
+              With reliability and speed in mind, worldwide data centers provide the
+              ackbone tor ultra-tast connectivitv. his ensures vour site will load
+              instantly, no matter where your readers are, keeping your site.
+            </p>
+          </div>
+        </div>
+        <div class="third mt-[85px] lg:mt-[150px] xl:mt-[260px] flex flex-col lg:flex-row items-center gap-[40px] relative">
+          <div class="third-img relative lg:w-[55%]">
+            <img class="hidden lg:block absolute lg:left-[-100px] xl:left-[-150px] top-[50%] translate-y-[-50%]" src="images/illustration-laptop-desktop.svg" alt="">
+            <img class="lg:hidden" src="images/illustration-laptop-mobile.svg" alt="">
+          </div>
+          <div class="third-text lg:ml-[-100px] lg:w-[45%] flex flex-col px-10 lg:px-0 text-center lg:text-left gap-[40px] xl:pr-[200px]">
+            <div class="free-container space-y-5">
+              <p class="free-title text-[24px] font-semibold text-[#3d3f61]">
+                Free, open, simple
+              </p>
+              <p class="free-description text-[15px] lg:text-sm text-[#4b5862]">
+                Blog is a free and open source application backed by a large community of helpful developers. it supports features such as code syntax highlighting.
+                RSS freeds, social media integration, third-party commenting tools. and works seamlessly with Google Analytics. The architecture is clean and is relatively easy to learn.
+              </p>
+            </div>
+            <div class="powerful-container space-y-5">
+              <p class="powerful-title text-[24px] font-semibold text-[#3d3f61] px-[50px] lg:px-0">
+                Powerful tooling
+              </p>
+              <p class="powerful-description text-[15px] lg:text-sm text-[#4b5862]">
+                Batteries included. We built a simple and straightforward CLI tool that makes customization and deployment a breeze, but capable of
+                producing even the most complicated sites.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="mt-[85px] lg:mt-[230px] w-full bg-[#25252d] rounded-tr-[100px] p-[50px] lg:p-[80px] flex flex-col lg:flex-row gap-[50px] lg:gap-0 items-center lg:items-start">
+      <div class="logo lg:w-[20%] lg:flex lg:justify-center">
+        <img src="images/logo.svg" alt="">
+      </div>
+      <div class="footer-links-container flex flex-col lg:flex-row lg:w-[80%] lg:justify-around gap-[40px]">
+        <div class="product flex flex-col gap-[20px] lg:gap-[25px] text-center lg:text-left">
+          <span class="title text-lg text-white">Product</span>
+          <ul class="sub-items-menu text-white/60 space-y-3">
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Overview</a></li>
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Pricing</a></li>
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Marketplace</a></li>
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Features</a></li>
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Integrations</a></li>
+          </ul>
+        </div>
+        <div class="company flex flex-col gap-[20px] lg:gap-[25px] text-center lg:text-left">
+          <span class="title text-lg text-white">Company</span>
+          <ul class="sub-items-menu text-white/60 space-y-3">
+            <li><a class="hover:underline underline-offset-[4px]" href="#">About</a></li>
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Team</a></li>
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Blog</a></li>
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="connect flex flex-col gap-[20px] lg:gap-[25px] text-center lg:text-left">
+          <span class="title text-lg text-white">Connect</span>
+          <ul class="sub-items-menu text-white/60 space-y-3">
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Contact</a></li>
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Newsletter</a></li>
+            <li><a class="hover:underline underline-offset-[4px]" href="#">Linkedln</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
